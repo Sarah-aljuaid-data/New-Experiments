@@ -1,0 +1,46 @@
+{
+  "tokens": {
+    "n_unique_smiles": 68,
+    "tokens_mean": 51.411764705882355,
+    "tokens_median": 49.0,
+    "tokens_p90": 67.0,
+    "tokens_p95": 68.65,
+    "tokens_p99": 74.33,
+    "tokens_max": 75,
+    "n_truncated_at_128": 0,
+    "pct_truncated_at_128": 0.0
+  },
+  "proteins": {
+    "n_unique_proteins": 379,
+    "residues_mean": 744.8496042216359,
+    "residues_median": 632.0,
+    "residues_p95": 1390.9999999999995,
+    "residues_max": 2549,
+    "n_truncated_at_1200": 47,
+    "pct_unique_truncated": 12.401055408970976,
+    "pct_pairs_truncated": 14.293434206971089
+  },
+  "overlap": {
+    "train_vs_val": {
+      "shared_drugs": 68,
+      "shared_proteins": 371,
+      "shared_pairs": 126,
+      "pct_of_second_split_pairs": 4.387186629526463,
+      "shared_pairs_with_conflicting_label": 24
+    },
+    "train_vs_test": {
+      "shared_drugs": 68,
+      "shared_proteins": 372,
+      "shared_pairs": 177,
+      "pct_of_second_split_pairs": 3.2001446393057313,
+      "shared_pairs_with_conflicting_label": 46
+    },
+    "val_vs_test": {
+      "shared_drugs": 68,
+      "shared_proteins": 378,
+      "shared_pairs": 246,
+      "pct_of_second_split_pairs": 4.447658651238474,
+      "shared_pairs_with_conflicting_label": 28
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "parameters": {
+    "drug_encoder": {
+      "total": 44696064,
+      "trainable": 14767872
+    },
+    "protein_node_encoder": {
+      "total": 21634560,
+      "trainable": 14546688
+    },
+    "cross_fusion": {
+      "total": 6497280,
+      "trainable": 6497280
+    },
+    "vae": {
+      "total": 1251072,
+      "trainable": 1251072
+    },
+    "classifier": {
+      "total": 66816,
+      "trainable": 66816
+    },
+    "MODEL_TOTAL": {
+      "total": 74145792,
+      "trainable": 37129728
+    },
+    "discriminator": {
+      "total": 525313,
+      "trainable": 525313
+    }
+  },
+  "latency": [
+    {
+      "batch_size": 1,
+      "median_batch_s": 0.01613616943359375,
+      "ms_per_pair": 16.13616943359375,
+      "pairs_per_second": 61.9725768321513
+    },
+    {
+      "batch_size": 8,
+      "median_batch_s": 0.11958169937133789,
+      "ms_per_pair": 14.947712421417236,
+      "pairs_per_second": 66.89986880983807
+    },
+    {
+      "batch_size": 32,
+      "median_batch_s": 0.4877380132675171,
+      "ms_per_pair": 15.241812914609909,
+      "pairs_per_second": 65.6089932085086
+    }
+  ],
+  "sec_per_epoch_reference": 123.82740497589111,
+  "peak_gpu_mem_MB_training": 2739.61328125,
+  "gpu": "NVIDIA L4"
+}

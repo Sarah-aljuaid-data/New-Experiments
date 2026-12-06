@@ -1,0 +1,3 @@
+class,n,correct,error_rate
+interacting (y=1),303,164,0.45874587458745875
+non-interacting (y=0),5708,5299,0.07165381920112124

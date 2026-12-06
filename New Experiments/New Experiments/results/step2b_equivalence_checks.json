@@ -1,0 +1,17 @@
+{
+  "graph": {
+    "applicable": true,
+    "n_batches": 3,
+    "max_abs_difference": 2.384185791015625e-06,
+    "max_abs_value": 7.746547698974609,
+    "max_relative_difference": 3.077739767007713e-07
+  },
+  "eval_cache": {
+    "n_pairs": 512,
+    "labels_aligned": true,
+    "max_abs_logit_difference": 1.7881393432617188e-06,
+    "max_abs_logit": 1.5219767093658447,
+    "mean_abs_logit_difference": 4.910471034236252e-07
+  },
+  "passed": true
+}

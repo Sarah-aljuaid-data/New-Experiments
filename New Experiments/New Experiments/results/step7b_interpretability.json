@@ -1,0 +1,41 @@
+{
+  "shap": {
+    "method": "GradientExplainer",
+    "n_explained": 400,
+    "n_background": 100,
+    "latent_dim": 256,
+    "n_positive_explained": 14,
+    "n_negative_explained": 386,
+    "top_dims": [
+      146,
+      227,
+      140,
+      248,
+      198,
+      250,
+      141,
+      150,
+      82,
+      57
+    ],
+    "top_mean_abs": [
+      0.010494223885020344,
+      0.009776364464271294,
+      0.00802053219493129,
+      0.00691223612984151,
+      0.005257302851852236,
+      0.005112361110217416,
+      0.00492976593280135,
+      0.004920845893952522,
+      0.004826248361736928,
+      0.004729749933722341
+    ]
+  },
+  "attention": {
+    "available": true,
+    "n_pairs": 8,
+    "mean_entropy_ratio_vs_uniform": 0.9711436641910769,
+    "mean_top10pct_mass": 0.27333540096879005,
+    "uniform_reference_top10pct_mass": 0.1
+  }
+}
